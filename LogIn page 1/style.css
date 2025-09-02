@@ -1,0 +1,80 @@
+/* style.css */
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ZZ_5Jwvhsrxl1vgaW8_TOTc6g4H8UH0w8Q&s'); 
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #2a2a3b;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #f0f;  
+  color: white;
+  width: 300px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  background: #1e1e2f;
+  border: 2px solid #555;
+  border-radius: 15px;
+  color: white;
+  outline: none;
+}
+
+.input-box input:focus {
+  border-color: #0ff;
+  box-shadow: 0 0 5px #0ff;
+}
+
+.btn {
+  background: #00ffff;
+  border: none;
+  color: #000;
+  padding: 12px 0;
+  width: 100%;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #0cf;
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.links a {
+  color: #f0f;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
