@@ -2,7 +2,7 @@
 body {
   margin: 0;
   padding: 0;
-  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ZZ_5Jwvhsrxl1vgaW8_TOTc6g4H8UH0w8Q&s'); 
+  background-image: url('./IMG/universe.jpg'); 
   background-size: cover;       
   background-position: center;   
   background-repeat: no-repeat;
@@ -33,7 +33,7 @@ body {
 }
 
 .input-box input {
-  width: 100%;
+  width: 95%;
   padding: 10px;
   background: #1e1e2f;
   border: 2px solid #555;
@@ -52,16 +52,16 @@ body {
   border: none;
   color: #000;
   padding: 12px 0;
-  width: 100%;
+  width: 90%;
   border-radius: 25px;
   font-weight: bold;
   cursor: pointer;
   margin-bottom: 15px;
-  transition: background 0.3s;
+  transition: 0.3s;
 }
 
 .btn:hover {
-  background: #0cf;
+  background: rgb(29, 224, 250);
 }
 
 .links {
@@ -70,11 +70,12 @@ body {
   font-size: 14px;
 }
 
-.links a {
-  color: #f0f;
+.link a {
+  color: white;
   text-decoration: none;
+  text-decoration: underline;
 }
 
-.links a:hover {
-  text-decoration: underline;
+.link a:hover {
+  color: #00ffff;
 }
